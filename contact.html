@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+
+<div class="p-4 bg-emerald-950 flex flex-col md:flex-row items-center justify-between">
+
+<div class="text-white font-bold font-serif text-2xl mb-2 md:mb-0">
+<h1><img src="MFS.svg" alt=""></h1>
+</div>
+
+<div class="text-white flex flex-wrap justify-center gap-4 font-serif font-bold">
+<a href="Index.html" class="hover:text-emerald-500 ">Accueil</a>
+<a href="apropos.html" class="hover:text-emerald-500">A propos</a>
+<a href="experience.html" class="hover:text-emerald-500">Experience</a>
+<a href="competence.html" class="hover:text-emerald-500">Compétence</a>
+<a href="projet.html" class="hover:text-emerald-500">Projets</a>
+<a href="contact.html" class="hover:text-emerald-500">Contacts</a>
+</div>
+
+</div>
+
+
+<div class="bg-white">
+
+<main class="px-4 py-12 flex items-center justify-center">
+<div class="max-w-6xl w-full flex flex-col gap-10">
+
+
+<div class="text-center">
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-emerald-950 mb-2">
+Me <span class="text-black">Contacter</span>
+</h2>
+
+<p class="text-emerald-800 text-sm sm:text-base">
+Une question, une opportunité ? Écris-moi !
+</p>
+</div>
+
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+
+<form action="https://formspree.io/f/meelbber" method="POST"
+class="bg-emerald-800 rounded-2xl p-6 sm:p-8 flex flex-col gap-4">
+
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-white/70">Nom complet</label>
+<input type="text" name="nom" placeholder="Mame fatou" required
+class="bg-emerald-700 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-white/25 focus:outline-none focus:border-blue-400 w-full">
+</div>
+
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-white/70">Adresse email</label>
+<input type="email" name="email" placeholder="exemple@email.com" required
+class="bg-emerald-700 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-white/25 focus:outline-none focus:border-blue-400 w-full">
+</div>
+
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-white/70">Motif de contact</label>
+<select name="motif"
+class="bg-emerald-700  border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-blue-400 w-full">
+<option value="">Sélectionner un motif</option>
+<option value="stage">Proposition de stage</option>
+<option value="projet">Collaboration sur un projet</option>
+<option value="question">Question générale</option>
+<option value="autre">Autre</option>
+</select>
+</div>
+
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-white/70">Message</label>
+<textarea name="message" rows="5"
+placeholder="Bonjour Mame fatou..." required
+class="bg-emerald-700  border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-white/25 focus:outline-none focus:border-blue-400 resize-none w-full"></textarea>
+</div>
+
+<button type="submit"
+class="w-full py-3 rounded-xl bg-emerald-500  text-emerald-950  font-bold hover:bg-emerald-200  transition">
+Envoyer le message ✉️
+</button>
+
+</form>
+
+
+<div class="flex flex-col gap-6">
+
+<div>
+<h3 class="text-xl font-bold text-emerald-800 mb-1">Restons en contact</h3>
+<p class="text-black text-sm">
+N'hésite pas à me contacter via le formulaire ou directement par email ou téléphone.
+</p>
+</div>
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+
+<div class="flex items-center gap-4 bg-emerald-700 rounded-xl px-4 py-4">
+<span class="text-2xl ">📞</span>
+<div>
+<p class="text-white/40 text-xs uppercase">Téléphone</p>
+<a href="tel:+221785868606"
+class="text-white font-semibold text-sm hover:text-blue-400">
++221 78 586 86 06
+</a>
+</div>
+</div>
+
+<div class="flex items-center gap-4 bg-emerald-700 rounded-xl px-4 py-4">
+<span class="text-2xl">📧</span>
+<div>
+<p class="text-white/40 text-xs uppercase">Email</p>
+<a href="mailto:mamefatousene08@gmail.com"
+class="text-white font-semibold text-sm hover:text-blue-400">
+mamefatousene08@gmail.com
+</a>
+</div>
+</div>
+
+</div>
+
+
+<div>
+<p class="text-black text-xs uppercase mb-3">Retrouve-moi sur</p>
+
+<div class="flex flex-col gap-3">
+
+<a href="https://www.linkedin.com" target="_blank"
+class="bg-emerald-700 rounded-xl px-4 py-3 hover:bg-emerald-200  transition">
+<span class="text-white font-semibold text-sm">LinkedIn</span>
+</a>
+
+<a href="https://www.instagram.com" target="_blank"
+class="bg-emerald-700 rounded-xl px-4 py-3 hover:bg-emerald-200  transition">
+<span class="text-white font-semibold text-sm">Instagram</span>
+</a>
+
+<a href="https://github.com" target="_blank"
+class="bg-emerald-700 rounded-xl px-4 py-3 hover:bg-emerald-200  transition">
+<span class="text-white font-semibold text-sm">GitHub</span>
+</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</main>
+
+</div>
+
+
+<div class="bg-emerald-950  p-3 text-center font-serif text-white">copyright ©</div>
+
+</body>
+</html>
